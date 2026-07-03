@@ -10,6 +10,6 @@ router.post('/register', authController.register);
 // 登录
 router.post('/login', authController.login);
 
-router.get('/profile', authMiddleware, authController.getProfile);  // 需要认证
+//router.get('/profile', authMiddleware, authController.getProfile);  // 需要认证
 
 module.exports = router;
